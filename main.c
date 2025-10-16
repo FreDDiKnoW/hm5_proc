@@ -1,7 +1,8 @@
 #include "src/list.h"
+#include "src/array_utils.h"
 
 int main() {
-    printf("Example from Task\n\n");
+    printf("\nTask-1\n");
     
     void** mylist = create_list();
     
@@ -31,5 +32,8 @@ int main() {
     print_list(mylist);
     printf("Current size: %zu\n", get_list_size(mylist));
     
+
+    printf("\nTask-2\n");
+    task2_main();
     return 0;
 }

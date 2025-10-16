@@ -1,7 +1,7 @@
 CC = gcc
 CFLAGS = -Wall -Wextra -std=c99
 
-SRC = src/list.c
+SRC = src/list.c src/array_utils.c
 MAIN = main.c
 TEST = tests/test.c
 
