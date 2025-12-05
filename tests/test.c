@@ -1,5 +1,5 @@
-#include "../src/list.h"
-#include "../src/array_utils.h"  
+#include "list.h"
+#include "array_utils.h"  
 #include <assert.h>
 #include <string.h>
 

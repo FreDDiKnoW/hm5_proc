@@ -1,5 +1,6 @@
 #include "list.h"
 #include <string.h>
+#include <stdio.h>
 
 #define MAX_CAPACITY 100  
 
